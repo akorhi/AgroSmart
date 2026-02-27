@@ -1,0 +1,27 @@
+season,temperature_min,temperature_max,humidity_min,humidity_max,rainfall_mm,suitable_crops,advisory,region
+Kharif,25,35,70,90,200,Rice|Maize|Cotton|Soybean|Groundnut,Prepare fields for monsoon sowing. Ensure proper drainage.,North India
+Kharif,28,38,75,95,250,Rice|Jute|Sugarcane|Pulses,Heavy rainfall expected. Delay sowing if waterlogged.,East India
+Kharif,26,34,80,95,300,Rice|Coconut|Banana|Spices,Ideal conditions for paddy transplanting.,South India
+Kharif,27,36,65,85,150,Cotton|Groundnut|Bajra|Castor,Moderate rainfall. Suitable for oilseeds.,West India
+Rabi,10,25,40,65,20,Wheat|Barley|Mustard|Chickpea,Ideal temperature for wheat sowing. Irrigate timely.,North India
+Rabi,15,28,50,70,30,Potato|Onion|Garlic|Pulses,Cool weather favorable for vegetables. Watch for frost.,East India
+Rabi,18,30,45,65,15,Groundnut|Sunflower|Millets|Sorghum,Dry conditions. Ensure adequate irrigation.,South India
+Rabi,12,27,35,55,10,Wheat|Cumin|Isabgol|Fennel,Low humidity ideal for spice crops.,West India
+Zaid,30,42,30,50,5,Watermelon|Muskmelon|Cucumber|Moong,Hot and dry. Provide shade for tender crops.,North India
+Zaid,28,38,40,60,15,Vegetables|Fodder|Sunflower,Ensure regular irrigation. Mulching recommended.,East India
+Zaid,32,40,35,55,10,Mango|Watermelon|Vegetables,Heat stress management needed. Evening irrigation preferred.,South India
+Zaid,33,45,25,45,0,Vegetables|Fodder crops|Bajra,Extreme heat. Limited crop options. Focus on fodder.,West India
+Pre-monsoon,25,38,50,75,50,Nursery preparation|Land preparation,Prepare nurseries for Kharif. Pre-monsoon showers expected.,All India
+Post-monsoon,20,32,55,75,30,Late Kharif harvest|Rabi sowing prep,Harvest mature crops. Begin Rabi field preparation.,All India
+Winter,5,20,60,85,10,Wheat|Potato|Peas|Mustard,Protect crops from frost. Irrigate during cold spells.,North India
+Winter,12,25,55,75,15,Vegetables|Flowers|Spices,Ideal growing conditions. Monitor for fungal diseases.,South India
+Monsoon-active,24,32,80,98,400,Rice|Jute|Maize,Heavy rainfall. Ensure drainage. Watch for pests.,East India
+Monsoon-break,28,38,60,80,50,Field operations|Weeding|Spraying,Utilize break for field operations and pest management.,All India
+Cyclone-prone,25,33,85,98,500,Emergency advisory,Secure crops and equipment. Avoid field operations.,Coastal areas
+Drought,30,45,20,40,0,Drought-tolerant varieties|Millets|Pulses,Water conservation critical. Use mulching and drip irrigation.,Arid regions
+Flood-prone,26,34,90,100,600,Post-flood recovery|Short duration varieties,Drainage essential. Re-sow if crops damaged.,River basins
+Heatwave,38,48,15,35,0,Fodder|Heat-tolerant varieties,Extreme heat. Provide shade. Irrigate early morning or evening.,Central India
+Cold-wave,0,10,70,90,5,Protected cultivation|Greenhouses,Severe cold. Use row covers. Smoke to prevent frost damage.,North plains
+Normal,22,32,50,70,100,All seasonal crops,Favorable conditions for agriculture. Follow standard practices.,Most regions
+El-Nino,28,40,40,60,Below normal,Drought-tolerant crops|Short duration,Prepare for below-normal rainfall. Choose short duration varieties.,All India
+La-Nina,24,34,70,95,Above normal,Water-intensive crops|Rice|Sugarcane,Expect above-normal rainfall. Ensure proper drainage.,All India

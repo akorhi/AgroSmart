@@ -1,0 +1,71 @@
+date,market,state,district,commodity,variety,min_price,max_price,modal_price,unit
+2024-01-15,Azadpur,Delhi,New Delhi,Tomato,Local,1500,2200,1800,Quintal
+2024-01-15,Azadpur,Delhi,New Delhi,Onion,Nasik,1200,1800,1500,Quintal
+2024-01-15,Azadpur,Delhi,New Delhi,Potato,Agra,800,1200,1000,Quintal
+2024-01-15,Azadpur,Delhi,New Delhi,Cauliflower,Local,1000,1500,1250,Quintal
+2024-01-15,Azadpur,Delhi,New Delhi,Cabbage,Local,600,900,750,Quintal
+2024-01-15,Vashi,Maharashtra,Mumbai,Tomato,Hybrid,1800,2500,2100,Quintal
+2024-01-15,Vashi,Maharashtra,Mumbai,Onion,Nashik Red,1400,2000,1700,Quintal
+2024-01-15,Vashi,Maharashtra,Mumbai,Potato,Local,900,1300,1100,Quintal
+2024-01-15,Vashi,Maharashtra,Mumbai,Brinjal,Local,1200,1800,1500,Quintal
+2024-01-15,Vashi,Maharashtra,Mumbai,Lady Finger,Local,2000,2800,2400,Quintal
+2024-01-15,Yeshwanthpur,Karnataka,Bangalore,Tomato,Local,1600,2300,1950,Quintal
+2024-01-15,Yeshwanthpur,Karnataka,Bangalore,Onion,Bellary,1100,1600,1350,Quintal
+2024-01-15,Yeshwanthpur,Karnataka,Bangalore,Potato,Hassan,850,1250,1050,Quintal
+2024-01-15,Yeshwanthpur,Karnataka,Bangalore,Carrot,Ooty,1500,2200,1850,Quintal
+2024-01-15,Yeshwanthpur,Karnataka,Bangalore,Beans,Local,2500,3500,3000,Quintal
+2024-01-16,Azadpur,Delhi,New Delhi,Tomato,Local,1550,2250,1850,Quintal
+2024-01-16,Azadpur,Delhi,New Delhi,Onion,Nasik,1250,1850,1550,Quintal
+2024-01-16,Azadpur,Delhi,New Delhi,Potato,Agra,820,1220,1020,Quintal
+2024-01-16,Azadpur,Delhi,New Delhi,Green Chilli,Local,3000,4500,3750,Quintal
+2024-01-16,Azadpur,Delhi,New Delhi,Ginger,Local,4000,5500,4750,Quintal
+2024-01-16,Koyambedu,Tamil Nadu,Chennai,Tomato,Local,1700,2400,2050,Quintal
+2024-01-16,Koyambedu,Tamil Nadu,Chennai,Onion,Small,1300,1900,1600,Quintal
+2024-01-16,Koyambedu,Tamil Nadu,Chennai,Potato,Local,880,1280,1080,Quintal
+2024-01-16,Koyambedu,Tamil Nadu,Chennai,Drumstick,Local,3500,5000,4250,Quintal
+2024-01-16,Koyambedu,Tamil Nadu,Chennai,Bitter Gourd,Local,2200,3200,2700,Quintal
+2024-01-17,Lasalgaon,Maharashtra,Nashik,Onion,Red,1350,1950,1650,Quintal
+2024-01-17,Lasalgaon,Maharashtra,Nashik,Onion,White,1500,2100,1800,Quintal
+2024-01-17,Pimpalgaon,Maharashtra,Nashik,Onion,Local,1300,1900,1600,Quintal
+2024-01-17,Manmad,Maharashtra,Nashik,Onion,Nashik Red,1400,2000,1700,Quintal
+2024-01-17,Kolhapur,Maharashtra,Kolhapur,Potato,Local,900,1350,1125,Quintal
+2024-01-18,Agra,Uttar Pradesh,Agra,Potato,Kufri Jyoti,750,1150,950,Quintal
+2024-01-18,Agra,Uttar Pradesh,Agra,Potato,Kufri Pukhraj,800,1200,1000,Quintal
+2024-01-18,Farrukhabad,Uttar Pradesh,Farrukhabad,Potato,Local,720,1120,920,Quintal
+2024-01-18,Hathras,Uttar Pradesh,Hathras,Potato,Chandramukhi,780,1180,980,Quintal
+2024-01-18,Aligarh,Uttar Pradesh,Aligarh,Potato,Local,760,1160,960,Quintal
+2024-01-19,Shimla,Himachal Pradesh,Shimla,Apple,Royal Delicious,8000,12000,10000,Quintal
+2024-01-19,Shimla,Himachal Pradesh,Shimla,Apple,Golden,7500,11500,9500,Quintal
+2024-01-19,Kinnaur,Himachal Pradesh,Kinnaur,Apple,Kinnauri,9000,13000,11000,Quintal
+2024-01-19,Kullu,Himachal Pradesh,Kullu,Apple,Local,7000,11000,9000,Quintal
+2024-01-19,Mandi,Himachal Pradesh,Mandi,Apple,Delicious,7200,11200,9200,Quintal
+2024-01-20,Ludhiana,Punjab,Ludhiana,Wheat,Sharbati,2200,2600,2400,Quintal
+2024-01-20,Ludhiana,Punjab,Ludhiana,Rice,Basmati,8500,12000,10250,Quintal
+2024-01-20,Amritsar,Punjab,Amritsar,Wheat,Local,2100,2500,2300,Quintal
+2024-01-20,Amritsar,Punjab,Amritsar,Rice,1121,6500,9000,7750,Quintal
+2024-01-20,Jalandhar,Punjab,Jalandhar,Wheat,HD2967,2150,2550,2350,Quintal
+2024-01-21,Guntur,Andhra Pradesh,Guntur,Chilli,Teja,18000,25000,21500,Quintal
+2024-01-21,Guntur,Andhra Pradesh,Guntur,Chilli,Byadgi,22000,30000,26000,Quintal
+2024-01-21,Warangal,Telangana,Warangal,Turmeric,Finger,12000,16000,14000,Quintal
+2024-01-21,Nizamabad,Telangana,Nizamabad,Turmeric,Local,11500,15500,13500,Quintal
+2024-01-21,Erode,Tamil Nadu,Erode,Turmeric,Salem,13000,17000,15000,Quintal
+2024-01-22,Rajkot,Gujarat,Rajkot,Groundnut,Bold,5500,7000,6250,Quintal
+2024-01-22,Rajkot,Gujarat,Rajkot,Cotton,Shankar-6,6000,7500,6750,Quintal
+2024-01-22,Junagadh,Gujarat,Junagadh,Groundnut,Java,5200,6700,5950,Quintal
+2024-01-22,Gondal,Gujarat,Rajkot,Groundnut,Local,5000,6500,5750,Quintal
+2024-01-22,Surendranagar,Gujarat,Surendranagar,Cotton,Local,5800,7300,6550,Quintal
+2024-01-23,Indore,Madhya Pradesh,Indore,Soybean,Yellow,4200,5200,4700,Quintal
+2024-01-23,Dewas,Madhya Pradesh,Dewas,Soybean,Local,4100,5100,4600,Quintal
+2024-01-23,Ujjain,Madhya Pradesh,Ujjain,Garlic,Local,8000,12000,10000,Quintal
+2024-01-23,Neemuch,Madhya Pradesh,Neemuch,Garlic,Big,9000,13000,11000,Quintal
+2024-01-23,Mandsaur,Madhya Pradesh,Mandsaur,Garlic,Medium,7500,11500,9500,Quintal
+2024-01-24,Siliguri,West Bengal,Darjeeling,Tea,CTC,18000,25000,21500,Quintal
+2024-01-24,Siliguri,West Bengal,Darjeeling,Tea,Orthodox,35000,50000,42500,Quintal
+2024-01-24,Jalpaiguri,West Bengal,Jalpaiguri,Tea,Green,28000,40000,34000,Quintal
+2024-01-24,Darjeeling,West Bengal,Darjeeling,Tea,First Flush,80000,120000,100000,Quintal
+2024-01-24,Alipurduar,West Bengal,Alipurduar,Tea,Dust,15000,22000,18500,Quintal
+2024-01-25,Thrissur,Kerala,Thrissur,Coconut,Milling,12000,15000,13500,1000 Nuts
+2024-01-25,Kozhikode,Kerala,Kozhikode,Coconut,Ball,13500,16500,15000,1000 Nuts
+2024-01-25,Palakkad,Kerala,Palakkad,Coconut,Tender,8000,11000,9500,1000 Nuts
+2024-01-25,Ernakulam,Kerala,Ernakulam,Banana,Nendran,4000,6000,5000,Quintal
+2024-01-25,Idukki,Kerala,Idukki,Pepper,Malabar,48000,55000,51500,Quintal

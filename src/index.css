@@ -1,0 +1,383 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Markdown prose styling for chat messages */
+  .prose {
+    @apply text-foreground;
+  }
+  .prose strong {
+    @apply font-bold;
+  }
+  .prose em {
+    @apply italic;
+  }
+  .prose ul {
+    @apply list-disc list-inside my-2;
+  }
+  .prose ol {
+    @apply list-decimal list-inside my-2;
+  }
+  .prose li {
+    @apply my-1;
+  }
+  .prose p {
+    @apply my-2;
+  }
+  .prose code {
+    @apply bg-muted px-1.5 py-0.5 rounded text-sm font-mono;
+  }
+  .prose pre {
+    @apply bg-muted p-3 rounded-lg overflow-x-auto my-2;
+  }
+  .prose h1, .prose h2, .prose h3, .prose h4 {
+    @apply font-bold mt-4 mb-2;
+  }
+  .prose h1 {
+    @apply text-xl;
+  }
+  .prose h2 {
+    @apply text-lg;
+  }
+  .prose h3 {
+    @apply text-base;
+  }
+  .prose blockquote {
+    @apply border-l-4 border-border pl-4 italic my-2;
+  }
+}
+
+/* Agricultural AI Platform Design System - AgroSmart
+All colors MUST be HSL for proper theming.
+*/
+
+@layer base {
+  :root {
+    --background: 120 20% 99%;
+    --foreground: 120 30% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 120 30% 10%;
+    --card-border: 120 10% 88%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 120 30% 10%;
+    --primary: 142 70% 42%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 142 65% 52%;
+    --primary-lighter: 142 50% 92%;
+    --secondary: 120 15% 95%;
+    --secondary-foreground: 120 20% 30%;
+    --muted: 120 10% 95%;
+    --muted-foreground: 120 10% 45%;
+    --accent: 45 90% 55%;
+    --accent-foreground: 45 80% 15%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 120 10% 88%;
+    --input: 120 10% 88%;
+    --ring: 142 70% 42%;
+    --radius: 0.75rem;
+    --success: 142 70% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 38 20% 15%;
+    --severity-high: 0 84% 60%;
+    --severity-medium: 38 92% 50%;
+    --severity-low: 142 70% 45%;
+    
+    /* Gradient tokens */
+    --gradient-hero: linear-gradient(135deg, hsl(142 70% 42%), hsl(160 60% 35%), hsl(200 65% 30%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(120 20% 98%));
+    --gradient-glow: radial-gradient(circle, hsl(142 70% 42% / 0.15), transparent 70%);
+    
+    /* Shadow tokens */
+    --shadow-sm: 0 1px 2px hsl(120 30% 10% / 0.05);
+    --shadow-md: 0 4px 12px hsl(120 30% 10% / 0.08);
+    --shadow-lg: 0 8px 30px hsl(120 30% 10% / 0.12);
+    --shadow-glow: 0 0 40px hsl(142 70% 42% / 0.2);
+    
+    /* Additional color tokens */
+    --blue: 217 91% 60%;
+    --orange: 25 95% 53%;
+    --teal: 170 60% 45%;
+    --purple: 280 65% 55%;
+
+    --sidebar-background: 120 15% 98%;
+    --sidebar-foreground: 120 20% 25%;
+    --sidebar-primary: 142 70% 42%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 120 15% 94%;
+    --sidebar-accent-foreground: 120 20% 25%;
+    --sidebar-border: 120 10% 88%;
+    --sidebar-ring: 142 70% 42%;
+  }
+
+  .dark {
+    /* Dark theme for agricultural platform */
+    --background: 120 15% 6%;
+    --foreground: 120 10% 95%;
+
+    --card: 120 15% 8%;
+    --card-foreground: 120 10% 95%;
+    --card-border: 120 15% 15%;
+
+    --popover: 120 15% 8%;
+    --popover-foreground: 120 10% 95%;
+
+    --primary: 142 60% 50%;
+    --primary-foreground: 120 15% 6%;
+    --primary-light: 142 55% 60%;
+    --primary-lighter: 142 30% 15%;
+
+    --secondary: 120 15% 12%;
+    --secondary-foreground: 120 10% 85%;
+
+    --muted: 120 15% 12%;
+    --muted-foreground: 120 8% 55%;
+
+    --accent: 45 80% 55%;
+    --accent-foreground: 45 20% 10%;
+
+    --success: 142 60% 50%;
+    --success-foreground: 120 15% 6%;
+    --warning: 45 85% 60%;
+    --warning-foreground: 45 20% 10%;
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 0 0% 98%;
+
+    --severity-high: 0 65% 55%;
+    --severity-medium: 45 85% 60%;
+    --severity-low: 142 60% 50%;
+
+    --border: 120 15% 15%;
+    --input: 120 15% 12%;
+    --ring: 142 60% 50%;
+    
+    /* Dark mode gradient tokens */
+    --gradient-hero: linear-gradient(135deg, hsl(142 60% 25%), hsl(160 50% 20%), hsl(200 55% 15%));
+    --gradient-card: linear-gradient(180deg, hsl(120 15% 8%), hsl(120 15% 6%));
+    --gradient-glow: radial-gradient(circle, hsl(142 60% 50% / 0.1), transparent 70%);
+    
+    /* Dark mode shadow tokens */
+    --shadow-sm: 0 1px 2px hsl(0 0% 0% / 0.2);
+    --shadow-md: 0 4px 12px hsl(0 0% 0% / 0.3);
+    --shadow-lg: 0 8px 30px hsl(0 0% 0% / 0.4);
+    --shadow-glow: 0 0 40px hsl(142 60% 50% / 0.15);
+
+    --sidebar-background: 120 15% 8%;
+    --sidebar-foreground: 120 10% 95%;
+    --sidebar-primary: 142 60% 50%;
+    --sidebar-primary-foreground: 120 15% 6%;
+    --sidebar-accent: 120 15% 12%;
+    --sidebar-accent-foreground: 120 10% 95%;
+    --sidebar-border: 120 15% 15%;
+    --sidebar-ring: 142 60% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    letter-spacing: -0.01em;
+    line-height: 1.5;
+    background-image:
+      radial-gradient(circle at 10% 10%, hsl(var(--primary) / 0.08), transparent 32%),
+      radial-gradient(circle at 90% 20%, hsl(var(--primary) / 0.06), transparent 30%),
+      radial-gradient(circle at 30% 80%, hsl(var(--primary) / 0.05), transparent 28%);
+    background-attachment: fixed;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display tracking-tight text-foreground;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-muted;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-primary/30 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary/50;
+  }
+}
+
+@layer components {
+  /* Upload area styling */
+  .upload-area {
+    @apply border-2 border-dashed border-primary/30 bg-primary-lighter/30 hover:border-primary/50 hover:bg-primary-lighter/50 transition-all duration-300;
+  }
+
+  /* Severity indicators */
+  .severity-high {
+    @apply bg-destructive/10 text-destructive dark:bg-destructive/20;
+  }
+  
+  .severity-medium {
+    @apply bg-warning/10 text-warning dark:bg-warning/20;
+  }
+  
+  .severity-low {
+    @apply bg-success/10 text-success dark:bg-success/20;
+  }
+
+  /* Card hover effect */
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-1 hover:border-primary/30;
+  }
+
+  /* Glass morphism effect */
+  .glass {
+    @apply bg-background/80 backdrop-blur-md border border-border/50;
+  }
+
+  /* Gradient text */
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary via-primary-light to-teal bg-clip-text text-transparent;
+  }
+
+  /* Animated underline */
+  .animated-underline {
+    @apply relative after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-primary after:transition-all after:duration-300 hover:after:w-full;
+  }
+
+  /* Pulse glow animation */
+  .pulse-glow {
+    @apply animate-pulse-glow;
+  }
+
+  /* Float animation */
+  .float {
+    @apply animate-float;
+  }
+
+  /* Fade in up animation */
+  .fade-in-up {
+    @apply animate-fade-in-up;
+  }
+
+  /* Feature highlight */
+  .feature-highlight {
+    @apply bg-gradient-to-br from-primary-lighter/30 to-accent/20 border border-primary/20;
+  }
+
+  /* Safe area padding for mobile devices */
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 8px);
+  }
+
+  /* Skeleton loading animation */
+  .skeleton-shine {
+    @apply relative overflow-hidden;
+    background: linear-gradient(
+      90deg,
+      hsl(var(--muted)) 0%,
+      hsl(var(--muted-foreground) / 0.1) 50%,
+      hsl(var(--muted)) 100%
+    );
+    background-size: 200% 100%;
+    animation: skeleton-loading 1.5s infinite;
+  }
+
+  @keyframes skeleton-loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+  }
+
+  /* Touch feedback for mobile */
+  .touch-feedback {
+    @apply active:scale-95 active:opacity-80 transition-all duration-100;
+  }
+
+  /* Shared page alignment */
+  .app-page {
+    @apply min-h-screen bg-gradient-to-br from-background via-background to-primary/5 pb-20 lg:pb-0;
+  }
+
+  .app-main {
+    @apply container mx-auto px-4 py-6 sm:py-8;
+  }
+
+  .app-main-compact {
+    @apply container mx-auto px-4 py-6 pb-24 sm:py-8 lg:pb-8;
+  }
+
+  .app-section-gap {
+    @apply mb-8;
+  }
+
+  /* Auth page shell */
+  .auth-page {
+    @apply min-h-screen text-foreground;
+    background:
+      radial-gradient(circle at 15% 15%, hsl(var(--primary) / 0.14), transparent 34%),
+      radial-gradient(circle at 85% 20%, hsl(var(--teal) / 0.18), transparent 36%),
+      linear-gradient(145deg, hsl(220 28% 12%), hsl(221 34% 9%));
+  }
+
+  .auth-page-grid {
+    @apply mx-auto grid min-h-screen max-w-7xl grid-cols-1;
+  }
+
+  .auth-visual-panel {
+    @apply relative hidden overflow-hidden border-r border-white/10 p-14 text-white lg:block;
+    background: linear-gradient(155deg, hsl(221 32% 10%), hsl(223 40% 8%));
+  }
+
+  .auth-form-panel {
+    @apply flex items-center justify-center px-6 py-10;
+    background: linear-gradient(160deg, hsl(220 32% 12%), hsl(222 38% 10%));
+  }
+
+  .auth-card {
+    @apply border-white/10 p-7 text-white shadow-2xl;
+    background: linear-gradient(170deg, hsl(219 33% 15%), hsl(222 34% 12%));
+  }
+
+  .auth-input {
+    @apply border-white/20 bg-white/5 text-white placeholder:text-white/55;
+  }
+
+  .auth-divider-line {
+    @apply h-px flex-1 bg-white/15;
+  }
+}
+
+/* Google page translation cleanup */
+#google_translate_element {
+  display: none !important;
+}
+
+.goog-te-banner-frame,
+.skiptranslate > iframe {
+  display: none !important;
+}
+
+body {
+  top: 0 !important;
+}
+
+.goog-tooltip,
+.goog-tooltip:hover,
+.goog-text-highlight {
+  background: transparent !important;
+  box-shadow: none !important;
+}
